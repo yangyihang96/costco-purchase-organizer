@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+env/
+.playwright-cli/
+* 2.*
+
+# Generated reports
+examples/output/
+outputs/
+real_run/
+*.tmp
+
+# Private Costco data. Keep real exports and reports out of public repos.
+*order*.csv
+*orders*.csv
+*costco_account_test*
+*costco_receipt*
+*invoice*.pdf
+*receipt*.pdf
+*purchase-report*.html
+*purchase-report*.png
+*purchase-analysis*.json
+*image-prompt*.txt
+
+# Keep the synthetic sample tracked.
+!examples/sample_orders.csv
+!examples/README.md

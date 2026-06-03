@@ -1,0 +1,6 @@
+interface:
+  display_name: "Costco Purchase Organizer"
+  short_description: "Costco purchase report with membership value"
+  default_prompt: "Use $costco-purchase-organizer to organize my Costco purchase history into a local HTML and PNG report with member savings and Executive reward analysis."
+policy:
+  allow_implicit_invocation: true

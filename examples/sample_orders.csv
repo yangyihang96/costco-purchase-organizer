@@ -1,0 +1,11 @@
+Transaction Date,Transaction ID,Item Number,Description,Qty,Item Total,Warehouse,Channel,Instant Savings,Executive Reward Eligible,Receipt Path,Status
+2026-01-17,T100,12345,Kirkland Signature Bath Tissue,2,49.98,Lidcombe,Warehouse,6.00,yes,receipts/T100.pdf,Completed
+2026-01-24,T101,23456,Kirkland Colombian Coffee Beans,3,59.97,Lidcombe,Warehouse,8.00,yes,receipts/T101.pdf,Completed
+2026-02-07,T102,34567,Michelin Tyre Installation,1,220.00,Marsden Park,Tyres,20.00,yes,receipts/T102.pdf,Completed
+2026-02-21,T103,45678,Rotisserie Chicken,1,6.99,Lidcombe,Warehouse,0.00,yes,receipts/T103.pdf,Completed
+2026-03-03,T104,56789,Costco Fuel Unleaded,1,120.00,Marsden Park,Fuel,5.00,no,receipts/T104.pdf,Completed
+2026-03-12,T105,67890,Kirkland Dishwasher Tablets,1,38.99,Lidcombe,Warehouse,10.00,yes,receipts/T105.pdf,Completed
+2026-04-02,T106,78901,Samsung 65 Inch TV,1,999.00,Online,Online,80.00,yes,receipts/T106.pdf,Delivered
+2026-04-16,T107,89012,Vitamins D3 Immune Support 200 Count,1,24.95,Lidcombe,Warehouse,4.00,yes,receipts/T107.pdf,Completed
+2026-05-05,T108,90123,Kirkland Paper Towel,1,32.99,Lidcombe,Warehouse,6.00,yes,receipts/T108.pdf,Completed
+2026-05-19,T109,11223,Executive Membership Renewal,1,130.00,Lidcombe,Membership,0.00,no,receipts/T109.pdf,Paid
